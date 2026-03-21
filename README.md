@@ -19,4 +19,5 @@ Input alignments (if included)
 Calculated scores for each SSP family
 
 Aligned protein of plant SSP: *_align_plant.fas
+
 Aligned protein of protist SSP: *_align_protist.fasta
