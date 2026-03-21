@@ -14,9 +14,10 @@ Gap characters are included in the denominator (total sequence count) but exclud
 The output is a data frame with one row per alignment position, containing the position index and the two traceability scores. High scores indicate strong conservation of the amino acid state across the two groups, supporting deep evolutionary constraint.
 
 The HTML report Evolutionary_Traceability_Calculation.html contains the full analysis, including:
-Detailed explanation of the traceability metric
-Input alignments (if included)
-Calculated scores for each SSP family
+
+R code for this function;
+
+Calculated scores for each SSP family.
 
 Aligned protein of plant SSP: *_align_plant.fas
 
